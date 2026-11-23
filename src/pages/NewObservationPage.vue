@@ -4,9 +4,12 @@ const greeting = ref('Novo opažanje')
 </script>
 
 <template>
-    <h1>Novo opažanje</h1>
-    <p class="greeting">{{ greeting }}</p>
+  <q-page class="q-pa-md">
+    <h1 class="text-h5">Novo opažanje</h1>
+    <p>Ovdje će se unositi novo opažanje.</p>
+  </q-page>
 </template>
+
 
 <style>
 .greeting {
